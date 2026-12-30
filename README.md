@@ -2,7 +2,7 @@
 
 An Excel analysis of **246,395 HDB resale transactions** (January 2017 to December 2026) asking how resale prices have changed since 2017, and whether the change differs across towns and between mature and non-mature estates.
 
-![Excel dashboard summarising HDB resale prices, 2017 to 2026](Dashboard%20screenshot.png)
+![Excel dashboard summarising HDB resale prices, 2017 to 2026](Dashboard.png)
 
 ## Key findings
 
@@ -34,7 +34,7 @@ An Excel analysis of **246,395 HDB resale transactions** (January 2017 to Decemb
 | File | What it is |
 |---|---|
 | `HDB Resale Price Explorer Write Up.pdf` | Three-page write-up: question, data, method, findings, limitations and sources |
-| `Dashboard screenshot.png` | The Excel dashboard |
+| `Dashboard.png` | The Excel dashboard |
 | `HDB Towns Lookup.xlsx` | Town to region and estate-type lookup |
 
 The full Excel workbook (about 34 MB) is over GitHub's upload limit for the browser; it's available on request.
